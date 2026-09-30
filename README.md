@@ -39,8 +39,6 @@ On the engineering side, I work primarily with React, TypeScript, Supabase and P
   <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" />
 </div>
 
----
-
 ## Engineering Focus
 
 - Enterprise systems and business process automation
