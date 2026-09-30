@@ -13,19 +13,6 @@ On the engineering side, I work primarily with React, TypeScript, Supabase and P
 
 ---
 
-## Selected Projects
-
-| Project | What it demonstrates | Main stack |
-| --- | --- | --- |
-| **[Pau Pite](https://github.com/borgescodes/paupite)** | Mobile-first World Cup prediction platform with real-time rankings, RBAC/RLS, PWA, notifications and application workflows. | React, TypeScript, Supabase, PostgreSQL |
-| **[BagreFut](https://github.com/borgescodes/bagrefut)** | Football management platform built around transactional rules, wallet invariants, marketplace flows, seasons, training and a tested domain layer. | TypeScript, Supabase, PostgreSQL, Vitest |
-| **[Data Anonymizer](https://github.com/borgescodes/anonimizador)** | Privacy-focused browser application for CSV and Excel anonymization with deterministic masking and fully local processing. **[Live demo](https://borgescodes.github.io/anonimizador/)** | JavaScript, SheetJS, Tailwind CSS |
-| **[Bagre Royale](https://github.com/borgescodes/bagre-royale)** | Data-driven web experience for leagues, seasons, tournaments, standings and player statistics. **[Live demo](https://borgescodes.github.io/bagre-royale/)** | JavaScript, HTML, CSS |
-| **[Tello Drone Controller](https://github.com/borgescodes/tello-drone-controller)** | Java controller for DJI Tello drones focused on OOP, network communication and command-based flight control. | Java, Maven, UDP networking |
-| **[TeleZap](https://github.com/borgescodes/telezap)** | Real-time chat application exploring authentication, user presence and one-to-one messaging in a traditional server-rendered stack. | PHP, MySQL, AJAX |
-
----
-
 ## Core Stack
 
 <div align="left">
