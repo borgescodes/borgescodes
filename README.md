@@ -11,8 +11,6 @@ My work spans enterprise systems, SAP S/4HANA processes, master data governance,
 On the engineering side, I work primarily with React, TypeScript, Supabase and PostgreSQL, with a strong focus on domain rules, access control, data integrity, integrations and maintainable delivery.
 </p>
 
----
-
 ## Core Stack
 
 <div align="left">
