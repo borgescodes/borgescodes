@@ -26,4 +26,4 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./marks/sign-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./marks/sign-light.svg"><img width="100%" src="./marks/sign-light.svg" alt=""></picture></p>
 
-<p align="center"><a href="https://www.linkedin.com/in/borgescodes/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://github.com/borgescodes/?tab=repositories">Repositories</a> &nbsp; · &nbsp; <a href="./cosmos.py">Galaxy source</a></p>
+<p align="center"><a href="https://www.linkedin.com/in/borgescodes/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://github.com/borgescodes/?tab=repositories">Repositories</a></p>
