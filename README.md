@@ -24,8 +24,6 @@
 <a href="https://www.credly.com/badges/13ef1932-a3ea-494a-b188-809a3b9334c3/public_url"><img width="100" src="./badges/sap-platform-admin.png" alt="SAP Certified - SAP Business AI Platform Administrator" title="SAP Certified - SAP Business AI Platform Administrator"></a>
 <a href="https://www.credly.com/badges/b5d10553-9654-435c-a26e-4e19404e6ee5/public_url"><img width="100" src="./badges/sap-integration.png" alt="SAP Certified - Integration Developer" title="SAP Certified - Integration Developer"></a></p>
 
-<p align="center"><sub>SAP Certified &nbsp; · &nbsp; Generative AI Developer, CAP, ABAP Cloud, Fiori, platform administration and integration</sub></p>
-
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./marks/sign-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./marks/sign-light.svg"><img width="100%" src="./marks/sign-light.svg" alt=""></picture></p>
 
 <p align="center"><a href="https://www.linkedin.com/in/borgescodes/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://github.com/borgescodes/?tab=repositories">Repositories</a> &nbsp; · &nbsp; <a href="./cosmos.py">Galaxy source</a></p>
