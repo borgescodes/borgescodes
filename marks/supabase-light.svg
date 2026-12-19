@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="72" viewBox="0 0 94 72" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(47 25)"><path d="M2 -18L-14 2H-1V18L15 -2H2Z" stroke="#60249d" stroke-width="1.6" fill="#e1d0ff" opacity="1"/>
+<path d="M2 -18L-14 2H0Z" stroke="#60249d" stroke-width="1.4" fill="#8147ce" opacity="1"/>
+</g>
+<text x="47" y="65" font-size="13" fill="#211333" text-anchor="middle" letter-spacing="0" font-family="Arial,sans-serif" font-weight="500">Supabase</text>
+
+</svg>

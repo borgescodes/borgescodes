@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="72" viewBox="0 0 94 72" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(47 25)"><path d="M-2 -13Q-13 -19 -17 -11Q-20 -3 -12 10Q-9 12 -5 4M5 -12Q10 -18 17 -13Q21 -6 13 5L17 8Q13 11 9 9M-6 -3Q-8 -12 0 -14Q10 -14 11 -6L9 6Q10 18 4 18Q0 18 0 9V5Q-3 11 -10 8Q-5 7 -4 3L-6 -3Z" stroke="#60249d" stroke-width="1.65" fill="none" opacity="1"/>
+<circle cx="-2" cy="-4" r="1" fill="none" stroke="#8147ce" stroke-width="1.6"/><circle cx="6" cy="-4" r="1" fill="none" stroke="#8147ce" stroke-width="1.6"/></g>
+<text x="47" y="65" font-size="13" fill="#211333" text-anchor="middle" letter-spacing="0" font-family="Arial,sans-serif" font-weight="500">PostgreSQL</text>
+
+</svg>

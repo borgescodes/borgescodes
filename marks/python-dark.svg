@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="72" viewBox="0 0 94 72" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(47 25)"><path d="M-10 -11Q-10 -17 -4 -17H4Q10 -17 10 -11V-4Q10 0 5 0H-5Q-11 0 -11 8H-14Q-19 8 -18 -2Q-18 -8 -12 -8H0" stroke="#d3b0ff" stroke-width="1.7" fill="none" opacity="1"/>
+<circle cx="-5" cy="-13" r="1" fill="none" stroke="#a369fd" stroke-width="1.6"/><g transform="rotate(180)"><path d="M-10 -11Q-10 -17 -4 -17H4Q10 -17 10 -11V-4Q10 0 5 0H-5Q-11 0 -11 8H-14Q-19 8 -18 -2Q-18 -8 -12 -8H0" stroke="#d3b0ff" stroke-width="1.7" fill="none" opacity="1"/>
+<circle cx="-5" cy="-13" r="1" fill="none" stroke="#a369fd" stroke-width="1.6"/></g>
+</g>
+<text x="47" y="65" font-size="13" fill="#f1edfc" text-anchor="middle" letter-spacing="0" font-family="Arial,sans-serif" font-weight="500">Python</text>
+
+</svg>
