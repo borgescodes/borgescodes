@@ -4,17 +4,6 @@
 
 <p align="center"><strong>Software Engineering &nbsp; · &nbsp; Enterprise Systems &nbsp; · &nbsp; Agentic AI</strong><br>I build web applications, integrate SAP S/4HANA and develop tools for AI agents.</p>
 
-<p align="center"><picture><source media="(max-width: 720px)" srcset="./marks/mobile-work.svg"><source media="(prefers-color-scheme: dark)" srcset="./marks/arc-work-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./marks/arc-work-light.svg"><img width="100%" src="./marks/arc-work-light.svg" alt="Selected work"></picture></p>
-
-<p><a href="https://github.com/borgescodes/isorama"><picture><source media="(prefers-color-scheme: dark)" srcset="./marks/isorama-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./marks/isorama-light.svg"><img align="left" width="84" src="./marks/isorama-light.svg" alt="ISORAMA"></picture></a><a href="https://github.com/borgescodes/isorama"><strong>ISORAMA</strong></a><br>A 3D office where each AI agent gets a robot and a desk.<br><sub>Three.js &nbsp; · &nbsp; <a href="https://github.com/borgescodes/isorama/blob/isorama/bootstrap/docs/pipeline.md">Agent pipeline</a></sub></p>
-<br clear="left">
-
-<p><a href="https://github.com/borgescodes/control-vault"><picture><source media="(prefers-color-scheme: dark)" srcset="./marks/control-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./marks/control-light.svg"><img align="left" width="84" src="./marks/control-light.svg" alt="Control Vault"></picture></a><a href="https://github.com/borgescodes/control-vault"><strong>Control Vault</strong></a><br>An offline fuel log that estimates your remaining range.<br><sub>TypeScript · Supabase &nbsp; · &nbsp; <a href="https://github.com/borgescodes/control-vault/blob/main/src/modules/vehicle/domain/measuredTransition.test.ts">Tests</a></sub></p>
-<br clear="left">
-
-<p><a href="https://github.com/borgescodes/tello-drone-controller"><picture><source media="(prefers-color-scheme: dark)" srcset="./marks/tello-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./marks/tello-light.svg"><img align="left" width="84" src="./marks/tello-light.svg" alt="Tello Drone Controller"></picture></a><a href="https://github.com/borgescodes/tello-drone-controller"><strong>Tello Drone Controller</strong></a><br>Fly a DJI Tello over Wi-Fi from the command line.<br><sub>Java · UDP &nbsp; · &nbsp; <a href="https://github.com/borgescodes/tello-drone-controller/blob/main/src/main/java/ComandoRede.java">Source code</a></sub></p>
-<br clear="left">
-
 <p align="center"><picture><source media="(max-width: 720px)" srcset="./marks/mobile-stack.svg"><source media="(prefers-color-scheme: dark)" srcset="./marks/arc-stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./marks/arc-stack-light.svg"><img width="100%" src="./marks/arc-stack-light.svg" alt="Engineering stack"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./marks/react-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./marks/react-light.svg"><img width="80" src="./marks/react-light.svg" alt="React"></picture>
