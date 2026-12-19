@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="72" viewBox="0 0 94 72" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(47 25)"><path d="M-16 3V-16H16V16H-16V3" stroke="#a369fd" stroke-width="1.8" fill="none" opacity="1"/>
+<text x="1" y="11" font-size="19" fill="#d3b0ff" text-anchor="middle" letter-spacing="-0.8" font-family="Arial,sans-serif" font-weight="700">TS</text>
+</g>
+<text x="47" y="65" font-size="13" fill="#f1edfc" text-anchor="middle" letter-spacing="0" font-family="Arial,sans-serif" font-weight="500">TypeScript</text>
+
+</svg>

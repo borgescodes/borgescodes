@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="100" viewBox="0 0 116 100" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M50 47L26 24v11" stroke="#8147ce" stroke-width="4" fill="none" opacity="1"/>
+<path d="M50 45L26 24" stroke="#60249d" stroke-width="1" fill="none" opacity="1"/>
+<ellipse cx="26" cy="24" rx="19" ry="8" stroke="#8147ce" stroke-width="1.2"/><path d="M13 20l26 8" stroke="#60249d" stroke-width="2.8" fill="none" opacity="1"/>
+<circle cx="26" cy="24" r="2" fill="#211333" stroke="#60249d" stroke-width="1"/><path d="M50 47L77 29v11" stroke="#8147ce" stroke-width="4" fill="none" opacity="1"/>
+<path d="M50 45L77 29" stroke="#60249d" stroke-width="1" fill="none" opacity="1"/>
+<ellipse cx="77" cy="29" rx="19" ry="8" stroke="#8147ce" stroke-width="1.2"/><path d="M64 25l26 8" stroke="#60249d" stroke-width="2.8" fill="none" opacity="1"/>
+<circle cx="77" cy="29" r="2" fill="#211333" stroke="#60249d" stroke-width="1"/><path d="M50 47L22 63v11" stroke="#8147ce" stroke-width="4" fill="none" opacity="1"/>
+<path d="M50 45L22 63" stroke="#60249d" stroke-width="1" fill="none" opacity="1"/>
+<ellipse cx="22" cy="63" rx="19" ry="8" stroke="#8147ce" stroke-width="1.2"/><path d="M9 59l26 8" stroke="#60249d" stroke-width="2.8" fill="none" opacity="1"/>
+<circle cx="22" cy="63" r="2" fill="#211333" stroke="#60249d" stroke-width="1"/><path d="M50 47L70 72v11" stroke="#8147ce" stroke-width="4" fill="none" opacity="1"/>
+<path d="M50 45L70 72" stroke="#60249d" stroke-width="1" fill="none" opacity="1"/>
+<ellipse cx="70" cy="72" rx="19" ry="8" stroke="#8147ce" stroke-width="1.2"/><path d="M57 68l26 8" stroke="#60249d" stroke-width="2.8" fill="none" opacity="1"/>
+<circle cx="70" cy="72" r="2" fill="#211333" stroke="#60249d" stroke-width="1"/><path d="M30 44L51 32L69 42V54L48 65L30 56Z" stroke="#8147ce" stroke-width="1.5" fill="#f6f1ff" opacity="1"/>
+<path d="M30 44L51 32L69 42L48 54Z" stroke="#60249d" stroke-width="1.5" fill="#e1d0ff" opacity="1"/>
+<circle cx="39" cy="54" r="4" fill="#f6f1ff" stroke="#60249d" stroke-width="1.5"/><path fill="#60249d" transform="translate(51 43) scale(0.5)" d="M0 -10 Q1 -1 9 0 Q1 1 0 10 Q-1 1 -9 0 Q-1 -1 0 -10"/>
+
+</svg>
